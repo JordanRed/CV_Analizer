@@ -1,0 +1,39 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Archivos subidos / resultados locales
+uploads/
+data/
+*.pdf
+*.txt
+!requirements.txt
+!README.md
+!LICENSE
+!*.example
